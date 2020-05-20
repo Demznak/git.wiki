@@ -371,3 +371,6 @@ git request-pull v1.0 https://git.ko.xz/project master:for-linus
 
 ПЕРЕНОС ЛОКАЛЬНОЙ ВЕТКИ В УДАЛЕННЫЙ РЕПОЗИТОРИЙ
 git push -u origin <branch_name>
+
+ЧТОБЫ ВЕРНУТЬ СОСТОЯНИЕ ОДНОГО ФАЙЛА ДО ОПРЕДЕЛЕННОГО КОММИТА
+git checkout 3f25701874aa5a2c16cc6275fa30baa5b6e477a6 <имя_файла>
